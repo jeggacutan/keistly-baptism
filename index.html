@@ -2,22 +2,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8e5e9">
+<meta name="theme-color" content="#f6e1e4">
 
 <title>Keistly Jeiryne | Holy Baptism</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
+
 :root {
-  --pink: #f6dfe5;
   --ivory: #fffaf3;
+  --pink: #f6e1e4;
   --gold: #b99357;
-  --rose: #b77a8e;
-  --wine: #703d52;
-  --dark: #503242;
+  --rose: #c98d9f;
+  --wine: #613849;
+  --dark: #4b3540;
   --serif: "Cormorant Garamond", Georgia, serif;
   --script: "Great Vibes", cursive;
   --sans: "Montserrat", Arial, sans-serif;
@@ -41,37 +43,42 @@ body {
   color: var(--dark);
   font-family: var(--serif);
   font-size: 20px;
+  line-height: 1.55;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
 }
 
 header {
-  background: #fffaf5;
-  border-bottom: 1px solid #ddc6aa;
   padding: 20px 5%;
   text-align: center;
+  background: #fffaf4;
+  border-bottom: 1px solid #e1c9b4;
 }
 
 .brand {
   font-family: var(--script);
+  font-size: 43px;
   color: var(--wine);
-  font-size: 42px;
-  text-decoration: none;
 }
 
 nav {
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
   gap: 24px;
-  margin-top: 16px;
+  margin-top: 12px;
 }
 
 nav a {
-  text-decoration: none;
-  color: var(--wine);
   font-family: var(--sans);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 1px;
+  color: var(--wine);
 }
 
 nav a:hover {
@@ -79,157 +86,185 @@ nav a:hover {
 }
 
 .hero {
-  padding: 35px 5%;
+  padding: 30px 5% 45px;
   background: radial-gradient(
     ellipse at top,
-    #fffaf3,
+    #fff9f4,
     #f5dce3
   );
 }
 
 .hero-grid {
-  max-width: 1250px;
+  max-width: 1290px;
   margin: auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  box-shadow: 0 20px 60px #703d5220;
+  box-shadow: 0 24px 60px #74485419;
 }
 
-.hero-content {
+.hero-panel {
   position: relative;
   text-align: center;
-  padding: 65px 40px;
-  background: linear-gradient(140deg, #fffdfa, #f9e5ea);
+  padding: 60px 40px;
+  background: linear-gradient(
+    155deg,
+    #fffcf7,
+    #f7e4e6
+  );
   border: 1px solid var(--gold);
   outline: 1px solid #dec5a3;
   outline-offset: -12px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
 }
 
 .cross {
+  font-size: 45px;
   color: var(--gold);
-  font-size: 48px;
-  margin-bottom: 15px;
+  margin-bottom: 20px;
 }
 
 .eyebrow {
   font-family: var(--sans);
-  text-transform: uppercase;
   font-size: 11px;
   font-weight: 600;
-  letter-spacing: 2.5px;
-  line-height: 1.8;
+  text-transform: uppercase;
+  letter-spacing: 2px;
   color: var(--wine);
 }
 
 h1 {
   font-family: var(--script);
   font-weight: 400;
-  color: var(--wine);
-  font-size: clamp(55px, 7vw, 100px);
+  font-size: clamp(53px, 7vw, 100px);
   line-height: 1.15;
-  margin: 25px 0 8px;
+  color: var(--wine);
+  margin: 25px 0 10px;
 }
 
 .surname {
   display: block;
   font-family: var(--serif);
-  font-size: 0.43em;
+  font-size: 0.48em;
   font-weight: 500;
-  letter-spacing: 3px;
-  color: var(--rose);
+  letter-spacing: 2px;
+  color: #936176;
   margin-top: 10px;
 }
 
 .ornament {
   display: flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   gap: 12px;
-  color: var(--gold);
   margin: 25px auto;
+  color: var(--gold);
 }
 
 .ornament::before,
 .ornament::after {
   content: "";
-  width: 65px;
   height: 1px;
-  background: linear-gradient(
-    90deg, transparent, var(--gold)
-  );
-}
-
-.ornament::after {
-  transform: rotate(180deg);
+  width: 60px;
+  background: var(--gold);
 }
 
 .date {
-  font-size: 26px;
-  font-weight: 600;
   color: var(--wine);
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.5;
 }
 
-.hero-content p {
-  max-width: 420px;
+.hero-panel p {
   font-size: 23px;
-  line-height: 1.5;
+  max-width: 430px;
+  margin: 20px auto;
 }
 
 .parents {
   font-style: italic;
-  color: var(--rose);
+  color: #936176;
 }
 
-.hero-photo {
-  padding: 20px;
-  background: #ead8ce;
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 25px;
+  min-height: 46px;
   border: 1px solid var(--gold);
-  display: flex;
-  align-items: stretch;
-  overflow: hidden;
-}
-
-.hero-photo img {
-  width: 100%;
-  height: 100%;
-  max-height: 760px;
-  object-fit: cover;
-  border-radius: 260px 260px 4px 4px;
-  border: 2px solid var(--gold);
-  box-shadow: 0 0 0 5px #fff6e9;
-}
-
-.btn {
-  display: inline-block;
+  border-radius: 35px;
   background: var(--wine);
   color: white;
-  border: 1px solid var(--gold);
-  border-radius: 40px;
-  padding: 15px 27px;
   font-family: var(--sans);
   font-size: 12px;
+  font-weight: 600;
   letter-spacing: 1px;
-  text-decoration: none;
   cursor: pointer;
   transition: 0.3s;
 }
 
-.btn:hover {
-  background: var(--rose);
+.button:hover {
+  background: #a1687e;
 }
 
-.btn:disabled {
+.button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
 }
 
+.button.outline {
+  background: transparent;
+  color: var(--wine);
+}
+
+.button.outline:hover {
+  background: #f6e1e4;
+}
+
+.cta-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-photo {
+  background: radial-gradient(
+    ellipse at center,
+    #fff8ef,
+    #eed6db
+  );
+  padding: 28px;
+  border: 1px solid var(--gold);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.portrait-frame {
+  padding: 7px;
+  background: #fffaf5;
+  border: 1px solid var(--gold);
+  outline: 1px solid #cba66d;
+  outline-offset: 5px;
+  box-shadow: 0 14px 34px #6c40542a;
+  width: 100%;
+}
+
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
 .countdown-section {
-  text-align: center;
   padding: 35px 20px;
+  text-align: center;
   background: linear-gradient(
     135deg,
     #75445a,
@@ -244,168 +279,246 @@ h1 {
   color: #edd3a8;
 }
 
-.countdown {
+.timer {
   max-width: 550px;
   margin: 20px auto 0;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
 }
 
-.countdown div + div {
+.timer div + div {
   border-left: 1px solid #b9935780;
 }
 
-.countdown strong {
+.timer strong {
+  font-size: 44px;
   display: block;
-  font-size: 45px;
   font-weight: 500;
+  line-height: 1.2;
 }
 
-.countdown span {
+.timer span {
   font-family: var(--sans);
-  text-transform: uppercase;
   font-size: 10px;
+  text-transform: uppercase;
   letter-spacing: 1px;
 }
 
-section {
-  scroll-margin-top: 20px;
-}
-
 .message {
-  padding: 75px 25px;
-  text-align: center;
+  padding: 70px 25px;
   max-width: 760px;
   margin: auto;
+  text-align: center;
 }
 
-.quote {
-  font-size: 43px;
+.quotation {
   font-style: italic;
+  font-size: clamp(35px, 5vw, 48px);
   color: var(--wine);
+  line-height: 1.2;
 }
 
 .message p {
-  line-height: 1.6;
   font-size: 24px;
 }
 
 .section {
   padding: 75px 5%;
+  scroll-margin-top: 20px;
+}
+
+.section-title {
+  max-width: 750px;
+  margin: 0 auto 35px;
   text-align: center;
 }
 
 h2 {
   font-family: var(--script);
-  font-size: clamp(48px, 7vw, 75px);
-  font-weight: 400;
+  font-size: clamp(48px, 7vw, 74px);
   color: var(--wine);
+  font-weight: 400;
+  line-height: 1.15;
   margin: 12px 0;
 }
 
-.events {
-  background: linear-gradient(
-    135deg,
-    #fcf4f0,
-    #f6dfe5
-  );
-  border-block: 1px solid #ddc6aa;
+.section-title p {
+  font-size: 23px;
 }
 
-.cards {
-  max-width: 1050px;
-  margin: 40px auto 0;
+.schedule {
+  background: linear-gradient(
+    145deg,
+    #fbefed,
+    #f9e4e7
+  );
+  border-block: 1px solid #e1c9b4;
+}
+
+.event-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1050px;
+  margin: auto;
   gap: 25px;
 }
 
-.card {
+.event {
   padding: 35px;
+  text-align: center;
+  border: 1px solid var(--gold);
+  outline: 1px solid #e7d7c3;
+  outline-offset: -7px;
   background: linear-gradient(
     145deg,
     #fffdfa,
-    #fdf1f4
+    #fdf3f5
   );
-  border: 1px solid var(--gold);
-  outline: 1px solid #e7d6c1;
-  outline-offset: -7px;
   box-shadow: 0 10px 30px #703d5210;
 }
 
-.card-icon {
-  font-size: 40px;
+.event-icon {
   color: var(--gold);
+  font-size: 40px;
 }
 
-.card h3 {
-  font-size: 34px;
-  font-weight: 600;
+.event h3 {
   color: var(--wine);
+  font-size: 35px;
+  line-height: 1.2;
   margin: 12px 0;
 }
 
-.card p {
-  font-size: 22px;
-  line-height: 1.4;
-}
-
 .detail {
-  padding-top: 18px;
-  margin-top: 18px;
-  border-top: 1px solid #e5cdb9;
+  padding-top: 17px;
+  margin-top: 20px;
+  border-top: 1px solid #e4cbb8;
 }
 
-.detail-label {
+.detail dt {
+  color: #ab8355;
   font-family: var(--sans);
   font-size: 11px;
-  letter-spacing: 2px;
-  color: var(--gold);
   font-weight: 600;
   text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
-.detail-value {
+.detail dd {
+  margin: 8px 0;
   font-size: 27px;
   font-weight: 600;
   color: var(--wine);
-  margin-top: 6px;
+  line-height: 1.25;
+}
+
+.detail .place {
+  font-size: 21px;
+  font-weight: 500;
+  color: #805b69;
 }
 
 .reminder {
   color: var(--wine);
-  font-weight: 600;
   font-style: italic;
+  font-weight: 600;
+  font-size: 22px;
 }
 
 .godparents {
-  background: #fffaf3;
+  background: var(--ivory);
 }
 
-.godparent-list {
-  max-width: 800px;
-  margin: 35px auto 0;
+.sponsor-list {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 1100px;
+  gap: 24px;
+  margin: auto;
+}
+
+.sponsor-card {
   border: 1px solid var(--gold);
+  outline: 1px solid #e7d4b7;
+  outline-offset: -7px;
   background: linear-gradient(
-    135deg,
-    #fffaf4,
-    #f6dfe5
+    145deg,
+    #fffdfa,
+    #f7e5e8
   );
-  padding: 30px;
+  box-shadow: 0 10px 25px #74485410;
+  padding: 38px 25px;
+  text-align: center;
 }
 
-.godparent-list div + div {
-  border-left: 1px solid #dec5aa;
-}
-
-.godparent-list h3 {
+.sponsor-card h3 {
   font-family: var(--script);
-  font-size: 42px;
-  color: var(--wine);
+  font-size: clamp(40px, 5vw, 60px);
   font-weight: 400;
-  margin: 10px 0;
+  color: var(--wine);
+  margin: 0 0 8px;
+}
+
+.sponsor-caption {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #906a59;
+  margin-bottom: 25px;
+}
+
+.sponsor-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.sponsor-card li {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--wine);
+  padding: 6px 0;
+  line-height: 1.35;
+}
+
+.photos {
+  background: linear-gradient(
+    130deg,
+    #f9e8ec,
+    #fff8f3
+  );
+  border-top: 1px solid #dbc2a5;
+}
+
+.photo-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.photo-card {
+  display: block;
+  border: 1px solid var(--gold);
+  padding: 7px;
+  background: #fffaf5;
+  box-shadow: 0 9px 24px #74485419;
+  transition: transform 0.3s;
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2048 / 1365;
+  object-fit: contain;
 }
 
 .rsvp {
@@ -414,22 +527,24 @@ h2 {
     #fffaf3,
     #f3dce3
   );
+  border-block: 1px solid #e1c9b4;
 }
 
 .rsvp-card {
-  max-width: 650px;
+  max-width: 660px;
   margin: auto;
   padding: 45px;
-  background: #fffaf6;
   border: 1px solid var(--gold);
-  outline: 1px solid #e2c9a7;
-  outline-offset: -10px;
-  box-shadow: 0 15px 45px #703d521a;
+  outline: 1px solid #e7d4b7;
+  outline-offset: -9px;
+  background: #fffaf6;
+  box-shadow: 0 20px 50px #74485415;
+  text-align: center;
 }
 
 form {
   text-align: left;
-  margin-top: 30px;
+  margin-top: 25px;
 }
 
 label,
@@ -437,42 +552,41 @@ legend {
   display: block;
   font-family: var(--sans);
   font-size: 13px;
-  color: var(--wine);
   font-weight: 600;
+  color: var(--wine);
   margin-bottom: 10px;
 }
 
 input[type="text"],
 input[type="number"] {
   width: 100%;
+  background: white;
   padding: 14px;
   border: 1px solid #dfc1cb;
-  background: white;
   border-radius: 5px;
   font-family: var(--serif);
-  font-size: 21px;
+  font-size: 22px;
   color: var(--dark);
   margin-bottom: 20px;
 }
 
 fieldset {
-  border: 0;
-  margin: 5px 0 20px;
   padding: 0;
+  margin: 0 0 20px;
+  border: 0;
 }
 
 .choice {
+  padding: 14px;
   display: flex;
-  align-items: center;
   gap: 12px;
+  align-items: center;
   border: 1px solid #dfc1cb;
-  border-radius: 4px;
-  padding: 15px;
-  font-family: var(--serif);
-  font-size: 23px;
-  font-weight: 600;
-  cursor: pointer;
   background: white;
+  border-radius: 4px;
+  font-family: var(--serif);
+  font-size: 22px;
+  cursor: pointer;
 }
 
 .choice:has(input:checked) {
@@ -491,12 +605,13 @@ input[type="radio"] {
 }
 
 #rsvp-status {
+  color: var(--wine);
   font-family: var(--sans);
   font-size: 12px;
   line-height: 1.6;
 }
 
-.trap {
+.rsvp-trap {
   position: absolute;
   left: -9999px;
   width: 1px;
@@ -505,61 +620,69 @@ input[type="radio"] {
 }
 
 .blessing {
-  padding: 70px 25px;
   text-align: center;
-  color: var(--ivory);
+  padding: 70px 25px;
   background: linear-gradient(
     135deg,
-    #814d63,
-    #503242
+    #774459,
+    #523140
   );
+  color: #fff6ed;
   border-top: 3px double var(--gold);
 }
 
 .blessing h2 {
-  color: #fff4e3;
+  color: #fff6ed;
 }
 
 .blessing p {
   font-size: 24px;
 }
 
-.blessing .btn {
+.blessing .button {
   background: transparent;
-  border-color: #e1c295;
+  border-color: #d9b77e;
 }
 
 footer {
-  padding: 22px;
-  background: #402330;
-  color: white;
+  padding: 23px;
+  background: #3e2433;
+  color: #eedbdc;
   text-align: center;
   font-family: var(--sans);
   font-size: 12px;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
 @media (max-width: 760px) {
 
   .hero-grid,
-  .cards {
+  .event-grid,
+  .sponsor-list,
+  .photo-grid {
     grid-template-columns: 1fr;
   }
 
   .hero {
-    padding: 15px 5%;
+    padding: 15px 5% 25px;
   }
 
-  .hero-content {
+  .hero-panel {
     padding: 40px 22px;
   }
 
   .hero-photo {
-    padding: 18px;
-    aspect-ratio: 4 / 4.4;
+    padding: 24px 18px;
   }
 
-  .hero-photo img {
-    border-radius: 180px 180px 4px 4px;
+  .portrait-frame {
+    padding: 5px;
   }
 
   h1 {
@@ -568,31 +691,32 @@ footer {
 
   .surname {
     font-size: 0.5em;
-    letter-spacing: 2px;
+    letter-spacing: 1px;
   }
 
   .date {
-    font-size: 21px;
+    font-size: 22px;
   }
 
-  .countdown strong {
-    font-size: 33px;
+  .timer strong {
+    font-size: 34px;
   }
 
   .section {
-    padding: 50px 5%;
-  }
-
-  .card {
-    padding: 27px;
+    padding: 48px 5%;
   }
 
   .message {
     padding: 45px 25px;
   }
 
-  .quote {
-    font-size: 35px;
+  .event,
+  .sponsor-card {
+    padding: 30px 22px;
+  }
+
+  .sponsor-card li {
+    font-size: 23px;
   }
 
   .rsvp-card {
@@ -600,54 +724,64 @@ footer {
   }
 
   nav {
-    gap: 15px;
+    gap: 14px;
   }
 
-  .godparent-list {
-    padding: 20px 12px;
+  nav a {
+    font-size: 11px;
   }
 
-  .godparent-list h3 {
-    font-size: 34px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   html {
     scroll-behavior: auto;
   }
+
+  .photo-card:hover {
+    transform: none;
+  }
+
 }
+
 </style>
+
 </head>
 
 <body>
 
 <header>
-  <a class="brand" href="#home">
+
+  <a href="#home" class="brand">
     Keistly's Baptism
   </a>
 
   <nav>
     <a href="#home">HOME</a>
-    <a href="#details">WHEN & WHERE</a>
+    <a href="#details">WHEN &amp; WHERE</a>
     <a href="#godparents">GODPARENTS</a>
+    <a href="#gallery">PHOTOS</a>
     <a href="#rsvp">RSVP</a>
   </nav>
+
 </header>
 
 <main>
+
+<!-- HOME SECTION -->
 
 <section class="hero" id="home">
 
   <div class="hero-grid">
 
-    <div class="hero-content">
+    <div class="hero-panel">
 
       <div class="cross">✝</div>
 
       <div class="eyebrow">
         You are lovingly invited to<br>
-        the holy baptism of
+        the holy baptism of our daughter
       </div>
 
       <h1>
@@ -676,31 +810,49 @@ footer {
         Jeg Whistly &amp; Kenryu Gacutan
       </p>
 
-      <a href="#rsvp" class="btn">
-        CONFIRM ATTENDANCE
-      </a>
+      <div class="cta-row">
+
+        <a class="button" href="#rsvp">
+          CONFIRM ATTENDANCE
+        </a>
+
+        <a class="button outline" href="#details">
+          EVENT DETAILS
+        </a>
+
+      </div>
 
     </div>
 
     <div class="hero-photo">
-      <img
-        src="royal-baptism.png"
-        alt="Elegant pink and gold baptism floral arrangement"
-        onerror="this.onerror=null;this.src='baptism.png';"
-      >
+
+      <div class="portrait-frame">
+
+        <img
+          src="keistly-3.webp"
+          alt="Keistly with her loving parents"
+          width="2048"
+          height="1365"
+          fetchpriority="high"
+        >
+
+      </div>
+
     </div>
 
   </div>
 
 </section>
 
+<!-- COUNTDOWN SECTION -->
+
 <section class="countdown-section">
 
   <div class="eyebrow" id="countdown-label">
-    Counting down to our little blessing's special day
+    Counting down to Keistly's special day
   </div>
 
-  <div class="countdown" id="countdown">
+  <div class="timer" id="countdown">
 
     <div>
       <strong id="days">00</strong>
@@ -726,15 +878,17 @@ footer {
 
 </section>
 
+<!-- BIBLE VERSE -->
+
 <section class="message">
 
   <div class="eyebrow">
     A precious gift from above
   </div>
 
-  <div class="quote">
+  <p class="quotation">
     “Let the little children come to me.”
-  </div>
+  </p>
 
   <div class="eyebrow">
     Matthew 19:14
@@ -745,51 +899,60 @@ footer {
   <p>
     It is with grateful hearts that we invite you
     to witness this special milestone in Keistly's
-    life. Your presence and prayers will make
-    this day even more meaningful to our family.
+    life. Your presence and prayers will make this
+    day even more meaningful to our family.
   </p>
 
 </section>
 
-<section class="section events" id="details">
+<!-- EVENT DETAILS -->
 
-  <h2>When &amp; Where</h2>
+<section class="section schedule" id="details">
 
-  <div class="ornament">❦</div>
+  <div class="section-title">
 
-  <div class="date">
-    Thursday, January 14, 2027
+    <h2>When &amp; Where</h2>
+
+    <div class="ornament">❦</div>
+
+    <p>Thursday, January 14, 2027</p>
+
   </div>
 
-  <div class="cards">
+  <div class="event-grid">
 
-    <article class="card">
+    <article class="event">
 
-      <div class="card-icon">✝</div>
+      <div class="event-icon">✝</div>
 
       <h3>Holy Baptism</h3>
 
-      <div class="detail">
-        <div class="detail-label">Time</div>
-        <div class="detail-value">9:30 AM</div>
-      </div>
+      <dl class="detail">
 
-      <div class="detail">
-        <div class="detail-label">Church</div>
+        <dt>Time</dt>
 
-        <div class="detail-value">
-          Holy Cross Parish Church
-        </div>
+        <dd>9:30 AM</dd>
 
-        <p>Alcala, Pangasinan</p>
-      </div>
+      </dl>
+
+      <dl class="detail">
+
+        <dt>Church</dt>
+
+        <dd>Holy Cross Parish Church</dd>
+
+        <dd class="place">
+          Alcala, Pangasinan
+        </dd>
+
+      </dl>
 
       <p class="reminder">
         Kindly be on time for the baptism ceremony.
       </p>
 
       <a
-        class="btn"
+        class="button outline"
         href="https://www.google.com/maps/search/?api=1&query=Holy+Cross+Parish+Church+Alcala+Pangasinan"
         target="_blank"
         rel="noopener noreferrer"
@@ -799,35 +962,35 @@ footer {
 
     </article>
 
-    <article class="card">
+    <article class="event">
 
-      <div class="card-icon">♡</div>
+      <div class="event-icon">♡</div>
 
       <h3>Reception</h3>
 
-      <div class="detail">
+      <dl class="detail">
 
-        <div class="detail-label">Time</div>
+        <dt>Time</dt>
 
-        <div class="detail-value">
+        <dd>
           Immediately following the baptism ceremony
-        </div>
+        </dd>
 
-      </div>
+      </dl>
 
-      <div class="detail">
+      <dl class="detail">
 
-        <div class="detail-label">
-          Reception Venue
-        </div>
+        <dt>Reception Venue</dt>
 
-        <div class="detail-value">
+        <dd>
           MJ DiamondKey Commercial Building
-        </div>
+        </dd>
 
-        <p>Alcala, Pangasinan</p>
+        <dd class="place">
+          Alcala, Pangasinan
+        </dd>
 
-      </div>
+      </dl>
 
       <p class="reminder">
         Kindly proceed directly to the reception
@@ -835,7 +998,7 @@ footer {
       </p>
 
       <a
-        class="btn"
+        class="button outline"
         href="https://www.google.com/maps/search/?api=1&query=MJ+DiamondKey+Commercial+Building+Alcala+Pangasinan"
         target="_blank"
         rel="noopener noreferrer"
@@ -849,36 +1012,169 @@ footer {
 
 </section>
 
+<!-- GODPARENTS -->
+
 <section class="section godparents" id="godparents">
 
-  <div class="eyebrow">
-    With Love &amp; Guidance
+  <div class="section-title">
+
+    <div class="eyebrow">
+      With love and guidance
+    </div>
+
+    <h2>Our Godparents</h2>
+
+    <div class="ornament">❦</div>
+
+    <p>
+      To our dear Ninongs and Ninangs, thank you
+      for being part of Keistly's journey in faith.
+    </p>
+
   </div>
 
-  <h2>Our Godparents</h2>
+  <div class="sponsor-list">
 
-  <div class="ornament">❦</div>
+    <!-- GODFATHERS -->
 
-  <p>
-    Thank you for being part of our precious
-    little blessing's journey in faith.
-  </p>
+    <article class="sponsor-card">
 
-  <div class="godparent-list">
+      <h3>Godfathers</h3>
 
-    <div>
-      <h3>Ninongs</h3>
-      <p>To be announced</p>
-    </div>
+      <div class="sponsor-caption">Ninongs</div>
 
-    <div>
-      <h3>Ninangs</h3>
-      <p>To be announced</p>
-    </div>
+      <ul>
+        <li>Marrion Javier</li>
+        <li>Franz Joshua Gacutan</li>
+        <li>Kent Aibert Nulla</li>
+        <li>Bryon Nagtalon Ferrer</li>
+        <li>Emie Ferrer Jr.</li>
+        <li>Edriel Ferrer</li>
+        <li>Ian Noces</li>
+        <li>Floyd Cariño</li>
+        <li>Allen Jake Ferrer</li>
+        <li>Nolan</li>
+        <li>Jrain</li>
+        <li>Vincent James Isturis</li>
+        <li>Raymond</li>
+        <li>Jaime</li>
+        <li>Ryu</li>
+        <li>Leander Morry Ocado</li>
+        <li>Daniel Segundo</li>
+        <li>Rondell</li>
+        <li>Brian Salva</li>
+      </ul>
+
+    </article>
+
+    <!-- GODMOTHERS -->
+
+    <article class="sponsor-card">
+
+      <h3>Godmothers</h3>
+
+      <div class="sponsor-caption">Ninangs</div>
+
+      <ul>
+        <li>Queen Shiela Mae Nulla</li>
+        <li>Joanne Gacutan-Javier</li>
+        <li>Mary Knoll Galsim-Gacutan</li>
+        <li>Claudine Asuncion</li>
+        <li>Stephanie Villanda</li>
+        <li>Kim Terrado</li>
+        <li>Gleana Cammelle Comcom</li>
+        <li>Myca Mendoza</li>
+        <li>Hazel Gacutan-Bautista</li>
+        <li>April Mae Costales</li>
+        <li>Kaye Barte</li>
+        <li>Emyrose Ferrer-Macaraeg</li>
+        <li>Janine Perez</li>
+        <li>Zarah Velasquez Ferrer</li>
+        <li>Elyza Velasquez Ferrer</li>
+        <li>Bridgette Nebriaga</li>
+        <li>Leslie Ann Javier-Acara</li>
+      </ul>
+
+    </article>
 
   </div>
 
 </section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="section photos" id="gallery">
+
+  <div class="section-title">
+
+    <div class="eyebrow">
+      Our precious memories
+    </div>
+
+    <h2>Our Little Blessing</h2>
+
+    <div class="ornament">❦</div>
+
+  </div>
+
+  <div class="photo-grid">
+
+    <a
+      class="photo-card"
+      href="keistly-1.jpg"
+      target="_blank"
+      rel="noopener"
+    >
+
+      <img
+        src="keistly-1.jpg"
+        alt="Keistly's first photo"
+        width="2048"
+        height="1365"
+        loading="lazy"
+      >
+
+    </a>
+
+    <a
+      class="photo-card"
+      href="keistly-2.webp"
+      target="_blank"
+      rel="noopener"
+    >
+
+      <img
+        src="keistly-2.webp"
+        alt="Keistly's second photo"
+        width="2048"
+        height="1365"
+        loading="lazy"
+      >
+
+    </a>
+
+    <a
+      class="photo-card"
+      href="keistly-3.webp"
+      target="_blank"
+      rel="noopener"
+    >
+
+      <img
+        src="keistly-3.webp"
+        alt="Keistly's third photo"
+        width="2048"
+        height="1365"
+        loading="lazy"
+      >
+
+    </a>
+
+  </div>
+
+</section>
+
+<!-- RSVP FORM -->
 
 <section class="section rsvp" id="rsvp">
 
@@ -893,8 +1189,8 @@ footer {
     <div class="ornament">❦</div>
 
     <p>
-      Please let us know if you will be joining
-      us for Keistly's special day.
+      Please let us know if you can join us for
+      Keistly's baptism on January 14, 2027.
     </p>
 
     <form id="rsvp-form" method="POST">
@@ -904,8 +1200,8 @@ footer {
       </label>
 
       <input
-        type="text"
         id="guest-name"
+        type="text"
         name="guest_name"
         placeholder="Enter your full name"
         maxlength="150"
@@ -915,7 +1211,9 @@ footer {
 
       <fieldset>
 
-        <legend>WILL YOU BE ATTENDING?</legend>
+        <legend>
+          WILL YOU BE ATTENDING?
+        </legend>
 
         <label class="choice">
 
@@ -952,9 +1250,9 @@ footer {
         </label>
 
         <input
+          id="guest-count"
           type="number"
           name="guest_count"
-          id="guest-count"
           min="1"
           max="20"
           value="1"
@@ -963,14 +1261,16 @@ footer {
 
       </div>
 
-      <div class="trap" aria-hidden="true">
+      <div class="rsvp-trap" aria-hidden="true">
 
-        <label for="website-url">Leave blank</label>
+        <label for="website-url">
+          Leave blank
+        </label>
 
         <input
-          type="text"
           id="website-url"
           name="website_url"
+          type="text"
           tabindex="-1"
           autocomplete="off"
         >
@@ -982,9 +1282,9 @@ footer {
       </p>
 
       <button
-        id="rsvp-submit"
-        class="btn"
         type="submit"
+        class="button"
+        id="rsvp-submit"
         disabled
       >
         SEND RSVP
@@ -996,6 +1296,8 @@ footer {
 
 </section>
 
+<!-- THANK YOU SECTION -->
+
 <section class="blessing">
 
   <div class="eyebrow" style="color:#edd3a8;">
@@ -1005,16 +1307,23 @@ footer {
   <h2>Thank You</h2>
 
   <p>
-    Thank you for being part of our little blessing's
-    special day.
+    Thank you for being part of our little
+    blessing's special day.
   </p>
 
   <p>
-    With love,<br>
-    Jeg Whistly &amp; Kenryu Gacutan
+    We look forward to celebrating with you.
   </p>
 
-  <a href="#home" class="btn">
+  <p style="font-style: italic;">
+
+    With love,<br>
+
+    Jeg Whistly &amp; Kenryu Gacutan
+
+  </p>
+
+  <a class="button" href="#home">
     BACK TO TOP
   </a>
 
@@ -1023,174 +1332,213 @@ footer {
 </main>
 
 <footer>
+
   Keistly Jeiryne Nulla Gacutan
+
   <br>
+
   Holy Baptism • January 14, 2027
+
 </footer>
+
+<!-- RSVP CONFIGURATION -->
 
 <script src="rsvp-config.js"></script>
 
 <script>
 
-// BAPTISM COUNTDOWN — PHILIPPINE TIME
+// PHILIPPINE TIME COUNTDOWN
 
-const baptismDate = new Date(
-  "2027-01-14T09:30:00+08:00"
-).getTime();
+(function () {
 
-function updateCountdown() {
-
-  const difference = baptismDate - Date.now();
-
-  if (difference <= 0) {
-
-    document.getElementById("countdown-label")
-      .textContent = "Keistly's special day has arrived!";
-
-    document.getElementById("countdown").hidden = true;
-
-    return;
-  }
-
-  const days = Math.floor(
-    difference / 86400000
+  const target = Date.parse(
+    "2027-01-14T09:30:00+08:00"
   );
 
-  const hours = Math.floor(
-    (difference % 86400000) / 3600000
-  );
+  const timer =
+    document.getElementById("countdown");
 
-  const minutes = Math.floor(
-    (difference % 3600000) / 60000
-  );
+  let handle;
 
-  const seconds = Math.floor(
-    (difference % 60000) / 1000
-  );
+  function showCountdown() {
 
-  document.getElementById("days").textContent =
-    String(days).padStart(2, "0");
+    const remaining = Math.max(
+      0,
+      Math.floor((target - Date.now()) / 1000)
+    );
 
-  document.getElementById("hours").textContent =
-    String(hours).padStart(2, "0");
+    const days = Math.floor(
+      remaining / 86400
+    );
 
-  document.getElementById("minutes").textContent =
-    String(minutes).padStart(2, "0");
+    const hours = Math.floor(
+      remaining % 86400 / 3600
+    );
 
-  document.getElementById("seconds").textContent =
-    String(seconds).padStart(2, "0");
+    const minutes = Math.floor(
+      remaining % 3600 / 60
+    );
 
-}
+    const seconds = remaining % 60;
 
-updateCountdown();
-setInterval(updateCountdown, 1000);
+    document.getElementById("days").textContent =
+      String(days).padStart(2, "0");
 
+    document.getElementById("hours").textContent =
+      String(hours).padStart(2, "0");
 
-// RSVP GOOGLE SHEETS CONNECTION
+    document.getElementById("minutes").textContent =
+      String(minutes).padStart(2, "0");
 
-const form = document.getElementById("rsvp-form");
+    document.getElementById("seconds").textContent =
+      String(seconds).padStart(2, "0");
 
-const countWrap = document.getElementById(
-  "guest-count-wrap"
-);
+    if (remaining === 0) {
 
-const guestCount = document.getElementById(
-  "guest-count"
-);
+      document.getElementById(
+        "countdown-label"
+      ).textContent =
+        "Keistly's special day has arrived!";
 
-const status = document.getElementById(
-  "rsvp-status"
-);
+      timer.hidden = true;
 
-const submitButton = document.getElementById(
-  "rsvp-submit"
-);
+      if (handle) {
+        clearInterval(handle);
+      }
 
-const endpoint =
-  typeof RSVP_ENDPOINT === "string"
-    ? RSVP_ENDPOINT.trim()
-    : "";
-
-let ready = false;
-
-try {
-
-  const url = new URL(endpoint);
-
-  ready =
-    url.protocol === "https:" &&
-    url.hostname === "script.google.com" &&
-    /\/exec$/.test(url.pathname);
-
-} catch (error) {
-
-  ready = false;
-
-}
-
-if (ready) {
-
-  form.action = endpoint;
-
-  status.textContent =
-    "Your response will be shared privately with Keistly's family.";
-
-  submitButton.disabled = false;
-
-}
-
-function updateGuestCount() {
-
-  const selected = form.querySelector(
-    'input[name="attendance"]:checked'
-  );
-
-  const attending =
-    selected && selected.value === "Yes";
-
-  countWrap.hidden = !attending;
-  guestCount.disabled = !attending;
-  guestCount.required = !!attending;
-
-}
-
-form.addEventListener(
-  "change",
-  updateGuestCount
-);
-
-form.addEventListener("submit", function(event) {
-
-  if (!ready || !form.checkValidity()) {
-
-    event.preventDefault();
-
-    return;
+    }
 
   }
 
-  status.textContent = "Sending your RSVP...";
+  showCountdown();
 
-  submitButton.disabled = true;
+  if (Date.now() < target) {
 
-});
+    handle = setInterval(
+      showCountdown,
+      1000
+    );
 
-window.addEventListener("pageshow", function() {
+  }
+
+})();
+
+
+// RSVP FORM FUNCTIONALITY
+
+(function () {
+
+  const form =
+    document.getElementById("rsvp-form");
+
+  const wrap =
+    document.getElementById("guest-count-wrap");
+
+  const count =
+    document.getElementById("guest-count");
+
+  const status =
+    document.getElementById("rsvp-status");
+
+  const button =
+    document.getElementById("rsvp-submit");
+
+  const endpoint =
+    typeof RSVP_ENDPOINT === "string"
+      ? RSVP_ENDPOINT.trim()
+      : "";
+
+  let ready = false;
+
+  try {
+
+    const url = new URL(endpoint);
+
+    ready =
+      url.protocol === "https:" &&
+      url.hostname === "script.google.com" &&
+      /\/exec$/.test(url.pathname);
+
+  } catch (error) {
+
+    ready = false;
+
+  }
 
   if (ready) {
 
-    submitButton.disabled = false;
+    form.action = endpoint;
 
     status.textContent =
       "Your response will be shared privately with Keistly's family.";
 
+    button.disabled = false;
+
   }
 
-  updateGuestCount();
+  function updateCount() {
 
-});
+    const choice = form.querySelector(
+      'input[name="attendance"]:checked'
+    );
 
-updateGuestCount();
+    const attending =
+      choice && choice.value === "Yes";
+
+    wrap.hidden = !attending;
+
+    count.disabled = !attending;
+
+    count.required = !!attending;
+
+  }
+
+  form.addEventListener(
+    "change",
+    updateCount
+  );
+
+  form.addEventListener(
+    "submit",
+    function (event) {
+
+      if (!ready || !form.checkValidity()) {
+
+        event.preventDefault();
+
+        return;
+
+      }
+
+      status.textContent =
+        "Sending your RSVP...";
+
+      button.disabled = true;
+
+    }
+  );
+
+  window.addEventListener(
+    "pageshow",
+    function () {
+
+      if (ready) {
+
+        button.disabled = false;
+
+        status.textContent =
+          "Your response will be shared privately with Keistly's family.";
+
+      }
+
+      updateCount();
+
+    }
+  );
+
+  updateCount();
+
+})();
 
 </script>
 
